@@ -1,0 +1,36 @@
+name: VanishPlugin
+version: '${project.version}'
+main: com.nrleryx.vanish.VanishPlugin
+api-version: 1.20
+author: Nrleryx
+description: Lightweight & modern vanish system with actionbar status and tab hide
+
+commands:
+  vanish:
+    description: Toggle vanish mode
+    aliases: [v]
+    usage: /<command> [player]
+    permission: vanish.use
+  v:
+    description: Toggle vanish mode
+    usage: /<command> [player]
+    permission: vanish.use
+
+permissions:
+  vanish.*:
+    description: All vanish permissions
+    default: op
+    children:
+      vanish.use: true
+      vanish.see: true
+      vanish.others: true
+  vanish.use:
+    description: Use vanish command
+    default: op
+  vanish.see:
+    description: See vanished players
+    default: op
+  vanish.others:
+    description: Vanish other players
+    default: op
+

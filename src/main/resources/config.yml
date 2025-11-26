@@ -1,0 +1,11 @@
+actionbar:
+  enabled: true
+  message: "&7You are vanished"
+
+tab-hide: true
+allow-damage: false
+
+messages:
+  vanished: "&7You are now vanished"
+  unvanished: "&7You are no longer vanished"
+
